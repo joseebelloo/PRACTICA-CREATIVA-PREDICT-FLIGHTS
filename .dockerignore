@@ -1,0 +1,13 @@
+.git
+.gitignore
+.cursor
+**/venv
+venv
+__pycache__
+*.pyc
+kafka_2.12-3.9.0
+flight_prediction/target
+flight_prediction/project/target
+*.md
+.mcps
+terminals
